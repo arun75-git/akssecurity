@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AKS - Aap Ki Suraksha | Cyber Security</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#020617;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+position:fixed;
+width:100%;
+background:rgba(0,0,0,.5);
+backdrop-filter:blur(12px);
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#00d9ff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:30px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00d9ff;
+}
+
+.hero{
+
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 8%;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.75)),
+url("https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+
+}
+
+.hero-text{
+max-width:600px;
+}
+
+.hero-text h1{
+font-size:58px;
+line-height:1.2;
+margin-bottom:20px;
+}
+
+.hero-text h1 span{
+color:#00d9ff;
+}
+
+.hero-text p{
+font-size:18px;
+line-height:1.8;
+color:#ddd;
+margin-bottom:30px;
+}
+
+.btn{
+
+display:inline-block;
+padding:15px 35px;
+background:#00d9ff;
+color:black;
+text-decoration:none;
+font-weight:bold;
+border-radius:40px;
+transition:.3s;
+
+}
+
+.btn:hover{
+transform:translateY(-5px);
+box-shadow:0 0 20px cyan;
+}
+
+.hero-card{
+
+width:350px;
+height:350px;
+border:2px solid cyan;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:130px;
+box-shadow:0 0 60px cyan;
+
+}
+
+section{
+
+padding:80px 8%;
+
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#00d9ff;
+}
+
+.services{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+
+}
+
+.card{
+
+background:#07111f;
+padding:30px;
+border-radius:15px;
+transition:.3s;
+border:1px solid #123;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+box-shadow:0 0 20px cyan;
+
+}
+
+.card h3{
+margin-bottom:15px;
+color:#00d9ff;
+}
+
+.stats{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+
+}
+
+.stat{
+
+background:#081420;
+padding:30px;
+text-align:center;
+border-radius:15px;
+
+}
+
+.stat h2{
+
+font-size:45px;
+color:#00d9ff;
+
+}
+
+footer{
+
+background:#01040a;
+padding:40px;
+text-align:center;
+
+}
+
+footer p{
+
+color:#888;
+
+}
+
+@media(max-width:900px){
+
+.hero{
+
+flex-direction:column;
+justify-content:center;
+text-align:center;
+gap:50px;
+
+}
+
+.hero-text h1{
+
+font-size:42px;
+
+}
+
+.hero-card{
+
+width:250px;
+height:250px;
+font-size:90px;
+
+}
+
+nav{
+
+display:none;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">AKS</div>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Threats</a>
+<a href="#">Resources</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Protect Your <span>Digital World</span></h1>
+
+<p>
+
+AKS (Aap Ki Suraksha) provides cybersecurity awareness,
+threat intelligence, phishing education, and digital safety
+resources to help individuals and organizations stay secure online.
+
+</p>
+
+<a href="#" class="btn">Explore Security</a>
+
+</div>
+
+<div class="hero-card">
+
+🛡️
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Cyber Security Services</h2>
+
+<div class="services">
+
+<div class="card">
+
+<h3>🔒 Data Protection</h3>
+
+<p>
+Protect confidential information using modern encryption
+and secure storage techniques.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🛡️ Threat Detection</h3>
+
+<p>
+Monitor networks for malware, ransomware,
+and suspicious activities.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>📧 Phishing Awareness</h3>
+
+<p>
+Learn how phishing attacks work and how
+to recognize fraudulent emails and websites.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🌐 Network Security</h3>
+
+<p>
+Secure routers, firewalls, wireless networks,
+and enterprise infrastructure.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🔑 Password Security</h3>
+
+<p>
+Use strong passwords, MFA, and password managers
+to protect online accounts.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>☁ Cloud Security</h3>
+
+<p>
+Protect cloud applications, storage,
+and online services from cyber attacks.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Security Statistics</h2>
+
+<div class="stats">
+
+<div class="stat">
+
+<h2>99.9%</h2>
+
+<p>Protection Rate</p>
+
+</div>
+
+<div class="stat">
+
+<h2>24/7</h2>
+
+<p>Threat Monitoring</p>
+
+</div>
+
+<div class="stat">
+
+<h2>150+</h2>
+
+<p>Countries Protected</p>
+
+</div>
+
+<div class="stat">
+
+<h2>10K+</h2>
+
+<p>Users Educated</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Latest Threats</h2>
+
+<div class="services">
+
+<div class="card">
+
+<h3>🎣 Phishing</h3>
+
+<p>
+Fake emails and websites designed to steal
+usernames, passwords, and banking information.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>💻 Ransomware</h3>
+
+<p>
+Malicious software that encrypts files and
+demands payment to restore access.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>📱 Social Engineering</h3>
+
+<p>
+Attackers manipulate people into revealing
+confidential information.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2 style="color:#00d9ff;">AKS - Aap Ki Suraksha</h2>
+
+<br>
+
+<p>
+
+Stay Safe • Stay Secure • Stay Aware
+
+</p>
+
+<br>
+
+<p>
+
+© 2026 AKS. All Rights Reserved.
+
+</p>
+
+</footer>
+
+</body>
+</html>
